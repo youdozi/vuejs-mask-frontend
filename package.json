@@ -9,7 +9,6 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "axios": "^0.19.2",
     "core-js": "^3.6.4",
     "vue": "2.7.16",
     "vue-daum-map": "^1.0.15",
