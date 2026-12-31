@@ -3,7 +3,7 @@
     <v-row class="text-center">
       <v-col cols="12">
         <v-img
-          :src="require('../assets/logo.svg')"
+          :src="logo"
           class="my-3"
           contain
           height="200"
@@ -115,6 +115,7 @@
 
 <script>
   import VueDaumMap from 'vue-daum-map';
+  import logo from '../assets/logo.svg';
   import config from '../config';
 
   export default {
@@ -122,6 +123,7 @@
     components: {VueDaumMap},
 
     data: () => ({
+      logo,
       ecosystem: [
         {
           text: 'vuetify-loader',
