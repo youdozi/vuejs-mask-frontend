@@ -5,6 +5,9 @@ import autoprefixer from 'autoprefixer'
 
 export default defineConfig({
   plugins: [vue(), legacy()],
+  optimizeDeps: {
+    include: ['vue-daum-map > load-script-once']
+  },
   css: {
     postcss: {
       plugins: [autoprefixer()]
